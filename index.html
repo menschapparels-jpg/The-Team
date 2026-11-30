@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>MENSCH — Investor Business Readiness Plan</title>
+<title>MENSCH® — The Team</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@300;400;500&family=Arapey:ital@0;1&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
@@ -1113,7 +1113,7 @@ main .tile.wide img{object-fit:contain !important;width:auto !important;max-widt
 .src,.src-verified{color:#2C5F44 !important}
 .src-estimate{color:#7A5C4F !important}
 .src-needs{color:#8C4A3F !important}
-</style><style id="tbMark">.tb-mark{position:fixed;top:.625rem;right:.75rem;z-index:60;width:26px;height:26px;display:flex;align-items:center;justify-content:center;color:#1C1C1C;pointer-events:none}.tb-mark svg{width:100%;height:100%;display:block}@media(max-width:1023px){.tb-mark{top:.5rem;right:.625rem;width:23px;height:23px}}@media print{.tb-mark{position:absolute}}
+</style><style id="tbMark">.tb-mark{position:fixed;top:.625rem;right:.75rem;z-index:60;width:26px;height:26px;display:flex;align-items:center;justify-content:center;color:#33487D;pointer-events:none}[data-theme="dark"] .tb-mark{color:#E4DBCA}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tb-mark{color:#E4DBCA}}.topbar{padding-right:3.25rem !important}.tb-mark svg{width:100%;height:100%;display:block}@media(max-width:1023px){.tb-mark{top:.5rem;right:.625rem;width:23px;height:23px}}@media print{.tb-mark{position:absolute}}
 /* phone: let section headings wrap instead of forcing the page wide */
 @media(max-width:640px){
   .blk-h{flex-wrap:wrap;row-gap:.2rem}
@@ -1190,7 +1190,7 @@ const NAV=[
        ['calendar','Campaign Calendar'],['stack','Apps & Tools'],['kpi','What Gets Measured']]},
 {k:'social',n:'Social & Content',d:'Meghana · audience and content',ic:'◧',
  lead:'What we post, where, how often, and what it has to achieve. Plus the creator programme and the shoot calendar.',
- pts:['Platform plan and cadence','Four content pillars','Creator programme','Shoot and asset calendar'],
+ pts:['Platform plan and cadence','Twelve content pillars','Creator programme','Shoot and asset calendar'],
  subs:[['platforms','Platforms & Cadence'],['pillars','Content Pillars'],['creators','Creator Programme'],
        ['shoots','Shoots & Assets'],['kpi','What Gets Measured']]},
 {k:'ops',n:'Operations',d:'Gungun · product to doorstep',ic:'◩',
@@ -1318,12 +1318,12 @@ const BLURB={
  'digital/stack':'Every app, what it costs, who owns it.',
  'digital/kpi':'The eight numbers reported every Monday.',
  'social/platforms':'Where we post, how often, and in what format.',
- 'social/pillars':'The four content pillars and the weekly shape.',
+ 'social/pillars':'Twelve pillars, and how often — before and after launch.',
  'social/creators':'Three tiers, how to pick them, and the rights to get.',
  'social/shoots':'The shoot calendar and the asset rules.',
  'social/kpi':'The eight numbers reported every Monday.',
- 'ops/inventory':'Phase 1 in full — styles, colours, SKUs and pieces.',
- 'ops/production':'The five waves and the critical path back from April.',
+ 'ops/inventory':'Phase 1 in full — designs, sizes, SKUs and pieces.',
+ 'ops/production':'The phases and the critical path back from April.',
  'ops/warehouse':'Goods in to parcel out, and the standard at each step.',
  'ops/logistics':'What the customer is promised on delivery.',
  'ops/returns':'Twelve per cent, why ours should be lower, and the process.',
@@ -1332,7 +1332,7 @@ const BLURB={
  'ops/kpi':'The eight numbers reported every Monday.',
  'targets/year1':'The Year 1 scoreboard and how the three of you connect.',
  'targets/monthly':'The whole year, month by month, on one page.',
- 'targets/budget':'What we spend monthly, and the one-time set-up.',
+ 'targets/budget':'What we spend monthly, and the rules around it.',
  'tools/stack':'Sixteen tools with cost, owner and go-live month.',
  'tools/access':'Who has access to what, and the four rules around it.',
  'rhythm/week':'The meeting rhythm and how Monday runs.',
@@ -1346,7 +1346,7 @@ const T={                                     /* targets — from the approved p
  mon:['Apr 27','May 27','Jun 27','Jul 27','Aug 27','Sep 27','Oct 27','Nov 27','Dec 27','Jan 28','Feb 28','Mar 28']
 };
 const B={                                     /* budget — tight, and fixed */
- media:851667, running:108919, setup:3538000, mediaYr:10220000
+ media:851667, mediaYr:10220000
 };
 const LAUNCH=new Date('2027-04-01T00:00:00');
 const START =new Date('2026-11-01T00:00:00');
@@ -1364,7 +1364,7 @@ PAGES.home=()=>{
  const wk=Math.max(1,Math.ceil((new Date()-START)/6048e5));
  return `
 <div class="ph"><div class="ph-row"><div>
-  <h1>Mensch Team Dashboard</h1>
+  <h1>MENSCH® Team Dashboard</h1>
   <p class="sub">Everything the three of you need to get MENSCH open, and nothing you do not. Started 1 November 2026.</p>
  </div></div></div>
 
@@ -1402,11 +1402,11 @@ ${blkHead('Where we are','November 2026 to April 2027 is build. Nothing is sold 
   <td class="t-label muted">786 orders in month one, shipped inside 24 hours, nothing out of stock</td><td>All three</td></tr>
  </tbody></table></div></div>
 
-${blkHead('This month','What actually has to move')}
+${blkHead('This month','December 2026 — what actually has to move')}
 <div class="g3">
- ${[['Mudit','Shopify build started · Meta and Google accounts opened · tracking plan written'],
-    ['Meghana','Instagram live · first 30 pieces of content shot · 40 creators listed and contacted'],
-    ['Gungun','Vendor contracts signed · Phase 1 tech packs out · fabric booked for Wave 1']].map(([n,w])=>
+ ${[['Mudit','SEO and site requirements to Aman’s team by Fri 4 Dec · Meta Business Manager, Search Console, GA4 and Merchant Center set up by 4 Dec · theme and product templates ready'],
+    ['Meghana','Behind-the-scenes filming from Sundeepa’s first week · Kodai shoot booked by Fri 4 Dec · February photographer, video crew and models booked by Fri 18 Dec'],
+    ['Gungun','Launch styles sampled first, two sizes each for the shoot · trims and labels sourced · size set XS to XL confirmed']].map(([n,w])=>
   `<div class="panel"><div class="p-body"><div class="lbl">${esc(n)}</div>
     <p class="t-label muted" style="margin-top:.5rem">${esc(w)}</p></div></div>`).join('')}
 </div>
@@ -1422,8 +1422,8 @@ function sidebar(){
   <div class="sb-brand">
    <div class="sb-mark"><svg viewBox="0 -53 865 865" width="100%" height="100%" aria-label="MENSCH" role="img"><path fill="currentColor" fill-rule="evenodd" d="M473.0 752.0C528.3 746.5 565.3 726.6 590.3 689.0C612.5 655.5 631.6 600.4 642.5 538.5C643.3 533.5 644.2 528.5 644.5 527.4C644.9 525.7 647.6 524.4 658.7 520.5C715.5 500.9 756.2 466.4 773.8 423.0C781.9 403.1 784.0 387.4 782.9 357.0C780.7 301.3 761.8 250.3 728.6 210.6C725.0 206.3 722.0 202.6 722.0 202.6C722.0 202.5 732.2 192.1 744.8 179.4C780.4 143.5 801.7 115.9 826.5 73.5C839.2 51.9 861.9 6.6 860.7 5.4C860.5 5.1 855.8 9.1 850.4 14.2C820.2 42.7 780.0 72.2 738.5 96.2C716.4 109.0 707.3 113.9 683.0 126.0C659.0 138.0 646.0 144.0 644.1 144.0C643.5 144.0 639.1 142.2 634.3 139.9C580.5 114.7 509.6 101.0 433.1 101.0C357.1 101.0 285.6 114.6 233.1 139.1C221.4 144.6 221.3 144.6 213.4 141.0C197.7 133.7 159.8 114.8 150.0 109.3C144.2 106.0 136.9 101.9 133.7 100.1C130.5 98.4 126.0 95.7 123.5 94.2C121.1 92.7 115.8 89.5 111.8 87.1C77.1 66.0 39.2 37.2 10.7 10.1C7.0 6.6 4.0 3.9 4.0 4.2C4.0 7.5 30.2 59.5 40.5 76.5C66.5 119.6 89.1 148.4 124.0 183.0L143.8 202.5L140.3 206.5C118.3 231.6 100.9 264.3 91.6 297.8C82.9 329.1 79.6 372.2 84.0 396.6C91.2 436.5 115.4 470.0 156.0 496.5C169.0 504.9 190.0 514.8 208.5 521.1C220.0 524.9 222.0 526.5 222.0 531.8C222.0 540.9 235.1 595.2 242.6 617.8C271.1 703.1 304.7 736.8 374.0 749.4C381.5 750.8 393.8 752.1 410.5 753.4C419.0 754.1 461.9 753.1 473.0 752.0ZM404.5 716.0C363.3 712.8 336.1 702.5 317.4 682.9C296.0 660.4 277.1 615.0 263.6 553.5C262.2 546.9 258.7 527.9 255.9 511.1C254.0 500.1 249.1 494.3 239.6 492.0C221.4 487.5 196.0 477.1 180.4 467.8C156.4 453.6 138.7 435.6 128.7 415.4C119.6 397.0 117.4 379.9 120.0 348.5C125.8 281.2 158.1 227.7 215.2 190.6C220.0 187.5 224.1 185.0 224.3 185.0C224.6 185.0 228.3 183.0 232.7 180.6C254.3 168.4 291.3 155.3 323.0 148.7C394.3 133.7 483.9 134.6 552.5 151.0C677.7 181.0 745.8 257.6 746.3 369.0C746.4 390.6 744.6 399.1 736.5 415.5C719.1 451.0 684.0 475.1 624.8 492.4C613.6 495.7 611.2 499.6 608.0 520.0C596.0 595.9 573.0 657.8 547.1 684.0C531.1 700.2 509.7 709.5 478.3 714.0C462.4 716.3 422.4 717.4 404.5 716.0ZM436.2 420.8C441.5 402.2 447.0 383.6 454.4 358.8C456.8 350.5 457.9 346.8 464.5 324.5C467.9 313.0 471.6 300.5 477.5 280.5C480.1 271.7 484.3 257.3 486.9 248.6C489.4 239.8 492.0 232.5 492.5 232.3C493.1 232.1 497.1 241.6 501.4 253.2C505.7 264.9 510.1 276.5 511.0 279.0C512.8 283.5 521.9 308.1 539.4 354.8C544.6 368.8 549.1 380.5 549.4 380.8C549.7 381.1 550.3 381.1 550.6 380.7C551.1 380.2 561.4 353.5 564.0 346.0C564.5 344.6 569.2 332.0 574.5 318.0C579.8 304.0 587.9 282.1 592.6 269.5C597.3 256.9 602.7 242.6 604.6 237.8C606.5 233.0 608.0 228.6 608.0 228.0C608.0 227.3 589.1 227.0 550.9 227.0L493.8 227.0L494.5 223.8C494.9 222.0 495.3 219.8 495.3 219.0C495.5 217.7 487.8 217.5 432.6 217.2L369.7 217.0L370.3 220.2C370.6 222.0 371.1 224.3 371.5 225.2C372.2 226.9 369.1 227.0 314.6 227.0C282.9 227.0 257.0 227.3 257.0 227.6C257.0 227.9 257.9 230.5 259.1 233.3C260.2 236.2 261.6 239.6 262.2 241.0C262.7 242.3 267.0 253.8 271.7 266.5C276.4 279.1 281.0 291.5 282.0 294.0C282.9 296.5 287.7 309.1 292.5 322.0C297.3 334.9 302.1 347.8 303.2 350.5C304.2 353.2 307.2 361.2 309.8 368.2C312.4 375.3 314.9 381.0 315.5 381.0C316.1 381.0 320.3 370.6 325.0 357.9C329.7 345.2 334.2 333.0 335.1 330.7C336.8 326.2 348.3 295.5 362.8 256.7C367.7 243.6 372.1 232.5 372.6 232.0C373.2 231.4 374.6 234.5 376.2 240.3C377.6 245.3 380.0 253.6 381.5 258.5C387.5 279.0 393.5 299.2 396.7 310.0C398.6 316.3 401.7 326.7 403.5 333.0C410.4 356.7 412.1 362.7 414.0 368.5C415.0 371.8 416.7 377.6 417.9 381.5C419.0 385.4 421.3 393.2 423.0 399.0C424.7 404.8 427.0 412.6 428.1 416.5C431.6 428.5 432.1 430.0 432.9 430.0C433.2 430.0 434.8 425.8 436.2 420.8Z"/></svg></div>
    <div style="min-width:0">
-    <div class="sb-name">Mensch</div>
-    <div class="sb-sub">For Whatever Comes Next</div></div>
+    <div class="sb-name">Mensch®</div>
+    <div class="sb-sub">For whatever comes next.</div></div>
   </div>
   <nav class="sb-nav">
    ${NAV.map((s,i)=>{
@@ -1602,10 +1602,17 @@ ${blkHead('Brand positioning','Where we sit')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body">
  <p class="lead" style="max-width:68ch">A modern fashion label for the ones who like to do things differently. Rooted in individuality, inspired by nature and driven by what&rsquo;s next.</p>
 </div></div>
+${blkHead('Our lines','Word for word. Never reworded.')}
+<div class="g3" style="margin-bottom:1.25rem">
+ ${[['Tagline','For whatever comes next.'],['One-liner','Not made to follow the usual.'],
+    ['Brand expression','Born in the hills, not a boardroom.']].map(([h,w])=>
+ `<div class="panel"><div class="p-body"><div class="lbl">${esc(h)}</div>
+   <p class="lead" style="margin-top:.5rem">${esc(w)}</p></div></div>`).join('')}
+</div>
 ${blkHead('Product positioning','What we actually make')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body">
  <p class="lead" style="max-width:68ch">Contemporary clothing that balances everyday essentials with distinctive statement pieces. Thoughtful fits, quality fabrics and considered details, designed for comfort, versatility and repeat wear.</p>
- <p class="t-label muted" style="max-width:68ch;margin-top:.75rem"><b>MENSCH is for everyone.</b> We do not design a men&rsquo;s range and a women&rsquo;s range. We design clothing, in sizes S to XXL, and we write about it that way everywhere &mdash; site, captions, tech packs and replies.</p>
+ <p class="t-label muted" style="max-width:68ch;margin-top:.75rem"><b>MENSCH is for everyone.</b> We do not design a men&rsquo;s range and a women&rsquo;s range. We design clothing, in sizes XS to XL, and we write about it that way everywhere &mdash; site, captions, tech packs and replies.</p>
 </div></div>
 ${blkHead('What MENSCH is','One paragraph. Learn it.')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body">
@@ -1663,11 +1670,12 @@ ${blkHead('The palette','Six colours, in a strict order. Sky Indigo is the brand
 ${sw(PAL)}
 ${blkHead('Interface only','Reporting and dashboards. Never on product or campaign.')}
 ${sw(PAL_EXT)}
-${blkHead('The mark','Three rules')}
-<div class="g3">
- ${[['Never explain it','The bison is not described in captions, bios or copy. People who ask are told the story in person, not in a post.'],
-    ['Never stretch, rotate or recolour','Sky Indigo or charcoal on light, off-white on dark. That is the whole system.'],
-    ['Give it room','Clear space on all sides equal to the height of the mark. On a garment it sits alone.']].map(([h,w])=>
+${blkHead('The mark','Four rules')}
+<div class="g4">
+ ${[['Call it a bison','The Indian bison of the Western Ghats. No other name, and never the scientific name. If someone asks, say exactly that.'],
+    ['Never stretch, rotate or recolour','Sky Indigo or Forest Ink on light, Cloud White on dark. That is the whole system.'],
+    ['Give it room','Clear space on all sides equal to the height of the mark. On a garment it sits alone.'],
+    ['Top right, every page','On every page of every document and deck. The name MENSCH® appears on the document too. Nothing runs under or over the mark.']].map(([h,w])=>
  `<div class="panel"><div class="p-body"><div class="lbl">${esc(h)}</div>
    <p class="t-label muted" style="margin-top:.5rem">${esc(w)}</p></div></div>`).join('')}
 </div>`;
@@ -1708,6 +1716,9 @@ ${blkHead('The rules we never break','Anything on this page needs the founder to
    ['We do not promise a delivery date we have not checked','If stock is not in the warehouse, it is not live on the site.'],
    ['We do not argue with a customer in public','Take it to WhatsApp or email inside one reply.'],
    ['We do not use another brand’s photography, music or copy','Everything is ours or licensed. No exceptions.'],
+   ['We do not write the name without ®','MENSCH® wherever the name stands for the brand. Never ™.'],
+   ['We do not let AI touch the garment','AI is for atmosphere only — sky, light, landscape. Every garment on screen is real and filmed. No AI label on content for now.'],
+   ['We do not make our own mascot','The mascot is for social media only. Until the final artwork is issued, nobody draws, generates or posts a version of it.'],
    ['We do not share this dashboard','Not the link, not a screenshot, not a number from it.']]
  .map(([a,b])=>`<tr><td class="semi">${esc(a)}</td><td class="t-label muted">${esc(b)}</td></tr>`).join('')}
  </tbody></table></div></div>`;
@@ -1877,39 +1888,49 @@ ${blkHead('Where we are, and how often','Instagram is the brand. Everything else
 ${blkHead('Before launch','Nov 2026 to Mar 2027 — build the audience we sell to in April')}
 <div class="g4">
  ${[['Nov 2026','Account live, bio set, first 12 posts. Follow and engage 50 accounts a day.'],
-    ['Dec 2026','30 pieces banked. Begin the behind-the-scenes series — fabric, sampling, the studio.'],
-    ['Jan 2027','First creator seeding. 20 parcels out. Reels cadence to 5 a week.'],
-    ['Feb – Mar 2027','Countdown. Product teasers, no prices. 10,000 followers before 1 April.']].map(([h,w])=>
+    ['Dec 2026','30 pieces banked. Behind-the-scenes filming from Sundeepa’s first week — sketches, fabric, sampling, fittings.'],
+    ['Jan 2027','Kodai nature shoot, 11 – 13 Jan. Creator list built and agreed. Reels cadence to 5 a week.'],
+    ['Feb – Mar 2027','Pre-launch rhythm on Content Pillars. Teasers, no prices. 10 creator packs out three weeks before launch, embargoed to 1 April. 10,000 followers.']].map(([h,w])=>
  `<div class="panel"><div class="p-body"><div class="lbl">${esc(h)}</div>
    <p class="t-label muted" style="margin-top:.5rem">${esc(w)}</p></div></div>`).join('')}
 </div>`;
 
 PAGES['social/pillars']=()=>`
-${blkHead('Four pillars','Every post is one of these. If it is none of them, it does not go up.')}
+${blkHead('Before launch','February and March 2027 — what has to be live or ready by Day 1')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
- <thead><tr><th>Pillar</th><th data-n>Share</th><th>What it looks like</th><th>What it is for</th></tr></thead>
+ <thead><tr><th>Item</th><th>What it means</th><th>Frequency</th><th>Quantity</th><th>Owner</th></tr></thead>
  <tbody>
- ${[['The product','40%','The garment, worn and flat. Fabric, fit, detail, movement.','Sells. This is the one that converts.'],
-   ['The person','25%','Real people in the clothes, doing ordinary things. Not models posing.','Makes the customer see themselves in it.'],
-   ['How it is made','20%','Fabric arriving, patterns cut, the sample room, the studio.','Earns trust no advertisement can buy.'],
-   ['The world around it','15%','Light, texture, weather, the hills, quiet detail. No product at all.','Builds the feeling that makes the price make sense.']]
- .map(([a,b,c,d])=>`<tr><td class="semi">${esc(a)}</td><td data-n class="fig">${b}</td>
-   <td class="t-label muted">${esc(c)}</td><td class="t-label">${esc(d)}</td></tr>`).join('')}
+ ${[['Content bank','Shot, edited and approved before Day 1','One-off build, December to March','30 Reels, 60 product images','Meghana'],
+   ['Brand reveal','Wordmark, positioning, first look. The grid is built before the first post goes live','One-off, before the first post','Full Instagram grid','Meghana'],
+   ['Founder story','Why this brand exists. The most-watched piece a new brand makes','One-off, then 1 × month','1 long-form film','Founder, shot by Meghana'],
+   ['Product teasers','Fabric close-ups and construction detail. No full reveal, no prices','About 3 × week for 3 weeks','8 posts','Meghana'],
+   ['Behind the scenes','Factory floor, QC bench, the warehouse. Proof that this is real','2 × week','Story series','Meghana'],
+   ['Waitlist','Email and WhatsApp sign-up, with a first-order incentive inside the 10% limit','Always on','2,000 sign-ups, counted in the 5,000-email launch target','Mudit'],
+   ['Creator seeding','Gifting packs to micro-creators, embargoed to 1 April','One-off, 3 weeks before launch','10 packs','Meghana']]
+ .map(([a,b,c,d,e])=>`<tr><td class="semi">${esc(a)}</td><td class="t-label muted">${esc(b)}</td>
+   <td class="t-label semi">${esc(c)}</td><td class="t-label">${esc(d)}</td><td class="t-label">${esc(e)}</td></tr>`).join('')}
  </tbody></table></div></div>
-${blkHead('The weekly shape','Nine posts. Plan them on Friday for the week after.')}
-<div class="panel"><div class="p-body flush"><table class="t">
- <thead><tr><th>Day</th><th>Feed</th><th>Reel</th><th>Stories</th></tr></thead>
+${blkHead('After launch — twelve pillars','From 1 April 2027. Every post is one of these. If it is none of them, it does not go up.')}
+<div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
+ <thead><tr><th>Pillar</th><th>Platform</th><th>Format</th><th>Frequency</th><th>Owner</th><th>Goal</th></tr></thead>
  <tbody>
- ${[['Monday','Product — new or hero','Product in motion','Week ahead, polls'],
-   ['Tuesday','—','The person','Behind the scenes'],
-   ['Wednesday','How it is made','—','Customer messages, UGC'],
-   ['Thursday','Product — detail','Product in motion','Drop or restock'],
-   ['Friday','The world around it','The person','Styling, answers'],
-   ['Saturday','—','UGC or creator','Repost, community'],
-   ['Sunday','Product — flat lay','—','Quiet. One frame.']]
- .map(([a,b,c,d])=>`<tr><td class="semi">${esc(a)}</td><td class="t-label">${esc(b)}</td>
-   <td class="t-label">${esc(c)}</td><td class="t-label muted">${esc(d)}</td></tr>`).join('')}
- </tbody></table></div></div>`;
+ ${[['Product','Instagram, website','Reel + carousel','3 × week','Meghana','Conversion'],
+   ['Style education','Instagram, YouTube Shorts','Reel','2 × week','Meghana','Consideration'],
+   ['Fabric and construction','Instagram, website','Close-up video','1 × week','Meghana, with Gungun','Trust'],
+   ['Founder story','Instagram, LinkedIn','Long-form video','1 × month','Founder','Trust'],
+   ['Behind the scenes','Instagram Stories','Story series','2 × week','Meghana','Trust'],
+   ['Manufacturing','Instagram, YouTube','Documentary short','1 × month','Meghana, with Gungun','Differentiation'],
+   ['Customer stories','Instagram','UGC repost','3 × week','Meghana','Proof'],
+   ['Creator collaborations','Instagram, creator handles','Reel','15–20 × month','Meghana, with Mudit','Reach'],
+   ['Styling combinations','Instagram, website','Carousel','2 × week','Meghana','AOV'],
+   ['Drop announcements','All channels','Multi-format','Per drop','Mudit + Meghana','Urgency'],
+   ['Reviews and social proof','Website, Instagram','Static + video','Weekly','Gungun, with Mudit','Conversion'],
+   ['Store content','Instagram','Reel','Weekly from Year 2','Store team','Local reach']]
+ .map(([a,b,c,d,e,f])=>`<tr><td class="semi">${esc(a)}</td><td class="t-label muted">${esc(b)}</td>
+   <td class="t-label">${esc(c)}</td><td class="t-label semi">${esc(d)}</td><td class="t-label">${esc(e)}</td>
+   <td><span class="badge">${esc(f)}</span></td></tr>`).join('')}
+ </tbody></table></div></div>
+<div class="note">Plan every week on Friday for the week after. Frequencies are the floor, not the ceiling — never post fewer.</div>`;
 
 PAGES['social/creators']=()=>`
 ${blkHead('Creator programme','Reach we do not pay full price for')}
@@ -1940,8 +1961,9 @@ ${blkHead('Shoots and assets','The studio is in-house. Use it.')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
  <thead><tr><th>Shoot</th><th>When</th><th>What comes out of it</th><th>Who</th></tr></thead>
  <tbody>
- ${[['Sample and fabric','Monthly, from Nov 2026','Behind-the-scenes stills and clips for the how-it-is-made pillar','Meghana'],
-   ['Lookbook — Phase 1','February 2027','120+ images. Every style, every variant, flat and on body.','Meghana + Gungun'],
+ ${[['Behind the scenes','From Sundeepa’s first week, ongoing','Phone footage of sketches, fabric, samples and fittings. She agrees to filming before she starts.','Meghana'],
+   ['Kodai nature shoot','11 – 13 Jan 2027','About 8 Reels. No samples needed.','Meghana'],
+   ['Product shoot — Phase 1','15 – 19 Feb 2027','120+ images. Every style, flat and on body. Launch styles in hand, fit approved, by 10 Feb. Backup day 26 Feb.','Meghana + Gungun'],
    ['Launch film','March 2027','One 60-second film and six 15-second cutdowns','Meghana'],
    ['Monthly product','First week, every month','New styles and restocks, flat and on body','Meghana'],
    ['Content day','Every second Friday','Twenty reels banked in one session','Meghana']]
@@ -1954,7 +1976,9 @@ ${blkHead('Asset rules')}
     'Shoot vertical first. Crop to square after. Never the other way round.',
     'Natural light wherever possible. The off-white wall is the default ground.',
     'Name files properly: style-colour-shot-number. A good archive saves a week a year.',
-    'Nothing goes live without Mudit having the same assets for paid.'].map((x,i)=>
+    'Nothing goes live without Mudit having the same assets for paid.',
+    'Every style is shot on at least two people of different builds.',
+    'AI for atmosphere only. The garment is always real and filmed.'].map((x,i)=>
   `<div class="row" style="gap:.75rem;padding:.5rem 0;border-bottom:1px solid hsl(var(--line))">
     <span class="fig faint" style="min-width:1.5rem">${String(i+1).padStart(2,'0')}</span>
     <span class="t-label">${esc(x)}</span></div>`).join('')}
@@ -1970,7 +1994,7 @@ ${blkHead('What gets measured','Reported every Monday')}
    ['Average reel views','Rising month on month','Weekly','The honest read on whether the content is working'],
    ['Saves and shares','Above likes in importance','Weekly','Saves predict purchase better than any other signal'],
    ['Profile to site clicks','Rising','Weekly','Attention is only worth what it sends'],
-   ['Creator posts live','33 a month','Monthly','Reach we did not pay full price for'],
+   ['Creator posts live','15–20 a month','Monthly','Reach we did not pay full price for'],
    ['UGC collected','20 pieces a month','Monthly','Feeds Mudit the best-performing ad creative we have'],
    ['Reply time in DMs','Under 5 minutes','Daily','A DM is a customer, not a comment']]
  .map(([a,b,c,d])=>`<tr><td class="semi">${esc(a)}</td><td class="fig">${esc(b)}</td>
@@ -1983,56 +2007,35 @@ ${blkHead('What gets measured','Reported every Monday')}
 BUILT['social/platforms']=BUILT['social/pillars']=BUILT['social/creators']=BUILT['social/shoots']=BUILT['social/kpi']=true;
 
 /* ═══ OPERATIONS — GUNGUN ════════════════════════════════════════════════ */
-const INV=[['Shirt — LS cotton oxford',12,3,180,1800],['Shirt — LS linen-cotton',10,3,150,1500],
- ['T-shirt — SS boxy',8,3,120,1200],['T-shirt — LS',5,3,75,750],
- ['T-shirt — sleeveless',4,2,40,400],['Polo — SS piqué',6,3,90,900],
- ['Jacket — denim trucker',3,2,30,300],['Trousers — pleated wide twill',10,3,150,1500],
- ['Trousers — tailored, formal and party',9,3,135,1350],['Shorts — denim and jorts',5,2,50,500]];
-const SZ=[['S',.12],['M',.26],['L',.30],['XL',.22],['XXL',.10]];
-const WAVE=[['Wave 1','Apr 2027','Launch — shirts, tees, polos, trousers',4080,30],
- ['Wave 2','Jun 2027','Second variants on sell-through',3060,22],
- ['Wave 3','Aug 2027','Shorts, denim and jacket depth',3060,20],
- ['Wave 4','Sep 2027','Phase 2 opens — corduroy, overshirt',2000,16],
- ['Wave 5','Nov 2027','Phase 2 completes — knitwear, outerwear',2000,15]];
+const INV=[['Shirts',15],['T-shirts',10],['Trousers',10],['Polos',6],
+ ['Denim',6],['Outerwear',6],['Knitwear',5],['Shorts',2]];
+const SZ=[['XS',3],['S',7],['M',10],['L',7],['XL',3]];
 
 PAGES['ops/inventory']=()=>{
- const tot=INV.reduce((a,r)=>[0,a[1]+r[1],a[2]+r[1]*r[2],a[3]+r[3],a[4]+r[4]],[0,0,0,0,0]);
+ const d=INV.reduce((a,r)=>a+r[1],0), per=SZ.reduce((a,r)=>a+r[1],0);
  return `
-${blkHead('Phase 1 — live 1 April 2027','Ten garments, 72 styles, 1,020 SKUs, 10,200 pieces')}
+${blkHead('Phase 1 — the first factory order',`Live 1 April 2027. ${d} designs, ${d*SZ.length} SKUs, ${grp(d*per)} pieces`)}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
- <thead><tr><th>Garment</th><th data-n>Styles</th><th data-n>Variants</th>
-  <th data-n>SKUs</th><th data-n>Pcs/SKU</th><th data-n>Pieces</th></tr></thead>
+ <thead><tr><th>Category</th><th data-n>Designs</th><th data-n>SKUs</th><th data-n>Pieces</th></tr></thead>
  <tbody>${INV.map(r=>`<tr><td class="semi">${esc(r[0])}</td>
-  <td data-n class="fig">${r[1]}</td><td data-n class="fig">${r[2]}</td>
-  <td data-n class="fig">${r[3]}</td><td data-n class="fig">${Math.round(r[4]/r[3])}</td>
-  <td data-n class="fig semi">${grp(r[4])}</td></tr>`).join('')}
- <tr><td class="semi">Total</td><td data-n class="fig semi">${tot[1]}</td>
-  <td data-n class="fig semi">${tot[2]}</td><td data-n class="fig semi">${grp(tot[3])}</td>
-  <td data-n class="fig semi">10</td><td data-n class="fig semi">${grp(tot[4])}</td></tr>
+  <td data-n class="fig">${r[1]}</td><td data-n class="fig">${r[1]*SZ.length}</td>
+  <td data-n class="fig semi">${grp(r[1]*per)}</td></tr>`).join('')}
+ <tr><td class="semi">Total</td><td data-n class="fig semi">${d}</td>
+  <td data-n class="fig semi">${d*SZ.length}</td><td data-n class="fig semi">${grp(d*per)}</td></tr>
  </tbody></table></div></div>
-${blkHead('What a variant means','It is not only colour')}
+${blkHead('How to read the table',`Designs × 5 sizes = SKUs. Each design is ${per} pieces.`)}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body">
- <p class="lead" style="max-width:68ch">A variant is a version of the same style in a different surface. That might be a different colour — but it might equally be a different print, a different wash, a different weave or a different finish.</p>
- <p class="t-label muted" style="margin-top:.75rem;max-width:68ch">The pattern, the fit and the construction stay identical. Only the face of the cloth changes. One oxford pattern can therefore give us a plain, a stripe and a textured weave, and all three count as one style in three variants.</p>
- <div class="g3" style="margin-top:1rem">
-  ${[['Colour','The same shirt in stone, charcoal and olive'],
-     ['Print or pattern','Plain, a fine stripe, a small repeat print'],
-     ['Wash or finish','Raw, rinsed, enzyme-washed — same denim, three faces']].map(([a,b])=>
-   `<div><div class="t-label semi">${esc(a)}</div>
-     <p class="t-micro faint" style="margin-top:.125rem;line-height:1rem">${esc(b)}</p></div>`).join('')}
- </div>
+ <p class="t-label muted" style="max-width:66ch">Take the shirts. ${INV[0][1]} designs, five sizes each, is ${INV[0][1]*SZ.length} separate things to count, pick and shelve. ${per} pieces of each design gives ${grp(INV[0][1]*per)} garments. One size system, XS to XL, for everyone. Every row works the same way.</p>
 </div></div>
-${blkHead('How to read the table','Styles × variants × 5 sizes = SKUs. Each SKU is ten pieces.')}
-<div class="panel" style="margin-bottom:1.25rem"><div class="p-body">
- <p class="t-label muted" style="max-width:66ch">Take the oxford shirt. Twelve styles, three variants each, five sizes each. That is 12 × 3 × 5 = 180 separate things to count, pick and shelve. Ten pieces of each gives 1,800 garments. Every row works the same way.</p>
-</div></div>
-${blkHead('Size curve','Applies to every variant. 1,020 SKUs, five sizes each.')}
+${blkHead('Size curve','The same for every design. M is deepest — it is what Bengaluru buys most.')}
 <div class="panel"><div class="p-body flush"><table class="t">
- <thead><tr><th>Size</th><th data-n>Share</th><th data-n>Per variant of 50</th><th data-n>Phase 1 total</th></tr></thead>
- <tbody>${SZ.map(([n,p])=>`<tr><td class="semi">${esc(n)}</td>
-  <td data-n class="fig">${Math.round(p*100)}%</td>
-  <td data-n class="fig">${Math.round(50*p)}</td>
-  <td data-n class="fig semi">${grp(Math.round(10200*p))}</td></tr>`).join('')}
+ <thead><tr><th>Size</th><th data-n>Per design</th><th data-n>Share</th><th data-n>Phase 1 total</th></tr></thead>
+ <tbody>${SZ.map(([n,q])=>`<tr><td class="semi">${esc(n)}</td>
+  <td data-n class="fig">${q}</td>
+  <td data-n class="fig">${Math.round(q/per*100)}%</td>
+  <td data-n class="fig semi">${grp(q*d)}</td></tr>`).join('')}
+ <tr><td class="semi">Total</td><td data-n class="fig semi">${per}</td><td data-n class="fig semi">100%</td>
+  <td data-n class="fig semi">${grp(per*d)}</td></tr>
  </tbody></table></div></div>
 <p class="t-micro faint" style="margin-top:.875rem">Costs and supplier pricing are not shown here. If you need a figure for a purchase order, ask the founder.</p>`;
 };
@@ -2040,38 +2043,42 @@ ${blkHead('Size curve','Applies to every variant. 1,020 SKUs, five sizes each.')
 PAGES['ops/production']=()=>`
 ${blkHead('Production calendar','Counted backwards from 1 April 2027')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
- <thead><tr><th>Wave</th><th>Cut</th><th>What it is</th><th data-n>Pieces</th><th data-n>Styles</th></tr></thead>
- <tbody>${WAVE.map(w=>`<tr><td class="semi">${esc(w[0])}</td><td class="t-label">${esc(w[1])}</td>
-  <td class="t-label muted">${esc(w[2])}</td><td data-n class="fig">${grp(w[3])}</td>
-  <td data-n class="fig">${w[4]}</td></tr>`).join('')}
- <tr><td class="semi">Total</td><td></td><td class="t-label muted">By Nov 2027</td>
-  <td data-n class="fig semi">14,200</td><td data-n class="fig semi">102</td></tr>
+ <thead><tr><th>Phase</th><th>When</th><th>What it is</th><th data-n>Designs</th><th data-n>Pieces</th></tr></thead>
+ <tbody>
+ <tr><td class="semi">Phase 1</td><td class="t-label">Launch, 1 Apr 2027</td>
+  <td class="t-label muted">Shirts, t-shirts, trousers, polos, denim, outerwear, knitwear, shorts</td>
+  <td data-n class="fig">60</td><td data-n class="fig">1,800</td></tr>
+ <tr><td class="semi">Phase 2</td><td class="t-label">Autumn–winter 2027</td>
+  <td class="t-label muted">In planning. Numbers are issued here once approved.</td>
+  <td data-n class="fig">—</td><td data-n class="fig">—</td></tr>
  </tbody></table></div></div>
-<div class="note" style="margin-bottom:1.25rem">Fabric must be placed by <b>January 2027</b> for an April cut — 45 days for weaving and finishing against mill minimums, 30 for cutting and making, 15 for QC and inward. Miss January and the launch moves.</div>
+<div class="note" style="margin-bottom:1.25rem">The date that cannot move is <b>10 February 2027</b> — every launch style in hand, fit approved, in two sizes for the product shoot. Phase 1 uses ready, export-quality fabric, so sampling, not weaving, is the critical path.</div>
 ${blkHead('The critical path','What has to happen, in this order')}
-<div class="panel"><div class="p-body">
- ${[['Nov 2026','Vendor contracts signed. Tech packs issued for all 71 Phase 1 styles.'],
-    ['Dec 2026','Fit samples approved. Trims and labels sourced. Size set confirmed.'],
-    ['Jan 2027','Fabric booked and paid. This is the hard deadline.'],
-    ['Feb 2027','Cutting begins. Warehouse racking installed. WMS configured.'],
+<div class="panel" style="margin-bottom:1.25rem"><div class="p-body">
+ ${[['Dec 2026','Launch styles sampled first. Trims and labels sourced. Size set XS to XL confirmed.'],
+    ['Jan 2027','Samples and fittings. Ready fabric booked for every Phase 1 design.'],
+    ['10 Feb 2027','Every launch style in hand, fit approved. This is the hard deadline.'],
+    ['Feb 2027','Bulk production. Warehouse racking installed. WMS configured.'],
     ['Mar 2027','Goods inward, QC, barcoding, shelving. Site stock-loaded and tested.'],
     ['1 Apr 2027','Open.']].map(([d,w])=>
   `<div class="row" style="gap:1rem;padding:.625rem 0;border-bottom:1px solid hsl(var(--line))">
     <span class="t-label semi" style="min-width:6.5rem">${esc(d)}</span>
     <span class="t-label muted">${esc(w)}</span></div>`).join('')}
-</div></div>`;
+</div></div>
+<p class="t-micro faint">Factories and quality control are handled by Sujit, routed through the founder.</p>`;
 
 PAGES['ops/warehouse']=()=>`
-${blkHead('The warehouse','Inside the office. 1,330 sq ft of it.')}
+${blkHead('The warehouse','17 ft × 77 ft — 1,309 sq ft. Holds about 4,080 garments.')}
 <div class="g4" style="margin-bottom:1.25rem">
- ${[['Pieces at launch','10,200','Phase 1, all received before 1 April'],
-    ['SKUs to track','1,020','Each one is a bin location'],
+ ${[['Pieces at launch','1,800','Phase 1, all received before 1 April'],
+    ['SKUs to track','300','Each one is a bin location'],
     ['Orders a day, April','26','786 across the month'],
     ['Orders a day, March 28','141','4,382 across the month']].map(([l,v,s])=>
   `<div class="panel"><div class="p-body"><div class="lbl-p faint">${esc(l)}</div>
    <div class="t-fig fig" style="margin-top:.375rem">${v}</div>
    <div class="t-micro faint" style="margin-top:.25rem">${esc(s)}</div></div></div>`).join('')}
 </div>
+<div class="note" style="margin-bottom:1.25rem">Stock passes the 4,080-garment capacity in <b>November 2027</b>. Overflow space or a third-party warehouse has to be ready before then.</div>
 ${blkHead('The flow','Goods in to parcel out')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
  <thead><tr><th>Step</th><th>What happens</th><th>Standard</th></tr></thead>
@@ -2214,23 +2221,23 @@ ${blkHead('Five months to build','1 November 2026 to 1 April 2027')}
  <tbody>
  ${[['Nov 2026','Shopify build starts. Ad accounts opened. Tracking plan written.',
      'Instagram live. First 12 posts. Content plan written.',
-     'Vendor contracts signed. Tech packs out for all 71 styles.'],
+     'Vendor contracts signed. Tech packs out for every Phase 1 design.'],
     ['Dec 2026','Theme built. Product templates ready. Klaviyo flows drafted.',
-     '30 pieces banked. Behind-the-scenes series begins.',
-     'Fit samples approved. Trims sourced. Size set confirmed.'],
+     '30 pieces banked. Behind-the-scenes filming from Sundeepa’s first week.',
+     'Launch styles sampled first. Trims sourced. Size set XS to XL confirmed.'],
     ['Jan 2027','Site in test. WhatsApp API applied for. Pixel verified.',
-     'Creator seeding begins — 20 parcels. Reels to 5 a week.',
-     'Fabric booked and paid. Office fit-out starts.'],
+     'Kodai shoot 11 – 13 Jan. Creator list agreed. Reels to 5 a week.',
+     'Ready fabric booked. Office fit-out starts.'],
     ['Feb 2027','Warm-up spend begins. 50 creatives built and paused.',
-     'Lookbook shot — 120+ images. Countdown begins.',
+     'Product shoot 15 – 19 Feb — 120+ images. Countdown begins.',
      'Cutting starts. Racking installed. WMS configured.'],
     ['Mar 2027','Full dress rehearsal. Test orders end to end.',
-     'Launch film cut. 10,000 followers.',
+     'Launch film cut. 10 creator packs out, embargoed. 10,000 followers.',
      'Goods inward, QC, barcoded, shelved. Site stock-loaded.']]
  .map(([m,a,b,c])=>`<tr><td class="semi">${esc(m)}</td><td class="t-label muted">${esc(a)}</td>
    <td class="t-label muted">${esc(b)}</td><td class="t-label muted">${esc(c)}</td></tr>`).join('')}
  </tbody></table></div></div>
-<div class="note">The one date that cannot move is <b>fabric booked in January</b>. Everything after it is sequential — 45 days weaving, 30 days cut and make, 15 days QC and inward. Slip January and 1 April slips with it.</div>`;
+<div class="note">The one date that cannot move is <b>10 February</b> — every launch style in hand, fit approved, in two sizes for the product shoot. Phase 1 uses ready fabric, so sampling, not weaving, sets the pace. Slip 10 February and 1 April slips with it.</div>`;
 
 PAGES['launch/milestones']=()=>`
 ${blkHead('Milestones','Each one has an owner and a date. No shared ownership.')}
@@ -2240,12 +2247,12 @@ ${blkHead('Milestones','Each one has an owner and a date. No shared ownership.')
  ${[['Brand kit issued to the team','Meghana','15 Nov 2026','Logo files, palette, type, tone-of-voice note in one folder'],
    ['Vendor contracts signed','Gungun','30 Nov 2026','All Phase 1 styles have a named vendor and a price'],
    ['Instagram at 1,000 followers','Meghana','31 Dec 2026','Organic only'],
-   ['Fit samples approved','Gungun','20 Dec 2026','Every Phase 1 style, size set signed off'],
-   ['Fabric booked','Gungun','31 Jan 2027','Paid and confirmed with the mill'],
+   ['Fabric booked','Gungun','31 Jan 2027','Ready export-quality fabric confirmed for every Phase 1 design'],
    ['Website feature-complete','Mudit','31 Jan 2027','Checkout works end to end with a real card'],
+   ['Launch samples approved','Founder','10 Feb 2027','Every launch style in hand, fit approved, two sizes each for the shoot'],
    ['WhatsApp API live','Mudit','15 Feb 2027','Templates approved, flows tested'],
    ['Lookbook shot','Meghana','28 Feb 2027','Every style, flat and on body'],
-   ['Goods received and counted','Gungun','20 Mar 2027','10,200 pieces, barcoded and shelved'],
+   ['Goods received and counted','Gungun','20 Mar 2027','1,800 pieces, barcoded and shelved'],
    ['Campaigns built and paused','Mudit','25 Mar 2027','50 creatives, all audiences, ready to switch on'],
    ['Dress rehearsal passed','All three','28 Mar 2027','Ten test orders placed, picked, packed, shipped, returned'],
    ['Open','All three','1 Apr 2027','']]
@@ -2256,9 +2263,9 @@ ${blkHead('Milestones','Each one has an owner and a date. No shared ownership.')
 PAGES['launch/readiness']=()=>`
 ${blkHead('Go-live checklist','Every line signed off before 1 April. No exceptions, no "we will fix it after launch".')}
 <div class="g3">
- ${[['Mudit — commerce',['Checkout tested with a real card, not a test order','Pixel and Conversions API firing, deduplicated','GA4 goals live','Page speed above 85 on mobile','All 1,020 SKUs live with correct stock','Klaviyo welcome, cart and browse flows on','WhatsApp templates approved','Campaigns built, paused, budgets set']],
+ ${[['Mudit — commerce',['Checkout tested with a real card, not a test order','Pixel and Conversions API firing, deduplicated','GA4 goals live','Page speed above 85 on mobile','All 300 SKUs live with correct stock','Klaviyo welcome, cart and browse flows on','WhatsApp templates approved','Campaigns built, paused, budgets set']],
     ['Meghana — content',['Lookbook live on every product page','Launch film cut and scheduled','Two weeks of posts queued','Creator parcels delivered and posts agreed','Stories plan for launch week written','UGC rights confirmed in writing']],
-    ['Gungun — operations',['10,200 pieces received and counted','Every SKU has a bin location','Packing stations set and stocked','Courier accounts live with backup','Returns portal tested','All eight SOPs signed','Ten dress-rehearsal orders completed','Support hours staffed for launch week']]]
+    ['Gungun — operations',['1,800 pieces received and counted','Every SKU has a bin location','Packing stations set and stocked','Courier accounts live with backup','Returns portal tested','All eight SOPs signed','Ten dress-rehearsal orders completed','Support hours staffed for launch week']]]
   .map(([h,items])=>`<div class="panel"><div class="p-body">
     <div class="lbl">${esc(h)}</div>
     <div style="margin-top:.625rem">${items.map(i=>
@@ -2337,27 +2344,8 @@ ${blkHead('The monthly budget','The lines you three control. Tight on purpose.')
  <tbody>
  <tr><td class="semi">Paid media</td><td data-n class="fig semi">${inr(B.media)}</td>
   <td data-n class="fig">${lk(B.mediaYr,2)}</td><td class="t-label">Mudit</td></tr>
- <tr><td class="semi">Rent, utilities and software</td><td data-n class="fig semi">${inr(B.running)}</td>
-  <td data-n class="fig">${lk(B.running*12,2)}</td><td class="t-label">Gungun</td></tr>
- <tr><td class="semi">Total running</td>
-  <td data-n class="fig semi">${inr(B.media+B.running)}</td>
-  <td data-n class="fig semi">${lk((B.media+B.running)*12,2)}</td><td></td></tr>
  </tbody></table></div></div>
-${blkHead('One-time set-up','January to March 2027')}
-<div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
- <thead><tr><th>Item</th><th data-n>Amount</th><th>When</th><th>Owner</th></tr></thead>
- <tbody>
- ${[['Office — electricals, AC, POP, CCTV, painting',500000,'Jan 2027','Gungun'],
-    ['Office furniture — 30 seats, cabins, partitions',600000,'Jan 2027','Gungun'],
-    ['Office security deposit (refundable)',600000,'Jan 2027','Founder'],
-    ['Studio and content equipment',885000,'Feb 2027','Meghana'],
-    ['Laptops — 15 at ₹50,000',750000,'Feb 2027','Founder'],
-    ['Printer',20000,'Feb 2027','Gungun'],
-    ['Warehouse — racking, benches, scales, software',183000,'Mar 2027','Gungun']]
- .map(([a,v,w,o])=>`<tr><td class="semi">${esc(a)}</td><td data-n class="fig">${inr(v)}</td>
-   <td class="muted">${esc(w)}</td><td class="t-label">${esc(o)}</td></tr>`).join('')}
- <tr><td class="semi">Total</td><td data-n class="fig semi">${inr(B.setup)}</td><td></td><td></td></tr>
- </tbody></table></div></div>
+<p class="t-micro faint" style="margin:-.5rem 0 1.25rem">Office, studio, warehouse and equipment purchases are run by the founder against the approved budget.</p>
 <div class="panel"><div class="p-body">
  <div class="lbl">Three rules about money</div>
  <div style="margin-top:.625rem">
