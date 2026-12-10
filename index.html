@@ -1193,8 +1193,8 @@ const NAV=[
        ['calendar','Campaign Calendar'],['stack','Apps & Tools'],['kpi','What Gets Measured']]},
 {k:'social',n:'Social & Content',d:'Meghana · audience and content',ic:'◧',
  lead:'What we post, where, how often, and what it has to achieve. Plus the creator programme and the shoot calendar.',
- pts:['Platform plan and cadence','Four content pillars','Creator programme','Shoot and asset calendar'],
- subs:[['platforms','Platforms & Cadence'],['pillars','Content Pillars'],['creators','Creator Programme'],
+ pts:['Platform plan and cadence','Pre-launch pillars, 16 Feb to 31 Mar','The twelve pillars, post-launch','Creator programme'],
+ subs:[['platforms','Platforms & Cadence'],['pillars','Content Pillars'],['prelaunch','Pre-Launch Pillars'],['content','The Twelve Pillars'],['creators','Creator Programme'],
        ['shoots','Shoots & Assets'],['kpi','What Gets Measured']]},
 {k:'ops',n:'Operations',d:'Gungun · product to doorstep',ic:'◩',
  lead:'Stock, production, the warehouse, shipping, returns and service. The machine that turns an order into a parcel a customer keeps.',
@@ -1321,6 +1321,8 @@ const BLURB={
  'digital/stack':'Every app, what it costs, who owns it.',
  'digital/kpi':'The eight numbers reported every Monday.',
  'social/platforms':'Where we post, how often, and in what format.',
+ 'social/prelaunch':'Pre-launch pillars, 16 Feb to 31 Mar \u2014 platform, format, frequency and when each starts.',
+ 'social/content':'The twelve pillars post-launch \u2014 platform, format, frequency, owner and funnel goal.',
  'social/pillars':'The four content pillars and the weekly shape.',
  'social/creators':'Three tiers, how to pick them, and the rights to get.',
  'social/shoots':'The shoot calendar and the asset rules.',
@@ -1863,6 +1865,62 @@ ${blkHead('What gets measured','Reported every Monday, no exceptions')}
 BUILT['digital/budget']=BUILT['digital/targets']=BUILT['digital/channels']=BUILT['digital/calendar']=BUILT['digital/kpi']=true;
 
 /* ═══ SOCIAL & CONTENT — MEGHANA ═════════════════════════════════════════ */
+PAGES['social/content']=()=>{
+ const T=[["Product", "Instagram, website", "Reel + carousel", "3× week", "1.5× week", "Creative", "Meghana", "Conversion"], ["Style education", "Instagram, YouTube Shorts", "Reel", "2× week", "1× week", "Creative", "Meghana", "Consideration"], ["Fabric and construction", "Instagram, website", "Close-up video", "1× week", "1.25× week", "Product Manager", "Meghana", "Trust"], ["Founder story", "Instagram, LinkedIn", "Long-form video", "1× month", "1× month", "Founder", "Rahul", "Trust"], ["Behind the scenes", "Instagram Stories", "Story series", "2× week", "Daily, stories", "Marketing", "Meghana", "Trust"], ["Manufacturing", "Instagram, YouTube", "Documentary short", "1× month", "1× month", "Product Manager", "Meghana", "Differentiation"], ["Customer stories", "Instagram", "UGC repost", "3× week", "1× week", "Marketing", "Meghana", "Proof"], ["Creator collaborations", "Instagram, creator handles", "Reel", "15–20× month", "1× week", "Marketing", "Mudit and Meghana", "Reach"], ["Styling combinations", "Instagram, website", "Carousel", "2× week", "1× week", "Creative", "Meghana", "AOV"], ["Drop announcements", "All channels", "Multi-format", "Per drop", "Per drop", "Marketing", "Mudit", "Urgency"], ["Reviews and social proof", "Website, Instagram", "Static + video", "Weekly", "Weekly on site", "Support", "Mudit", "Conversion"], ["Store content", "Instagram", "Reel", "Weekly from Y2", "Not in plan", "Retail Ops", "Not owned — Year 2", "Local reach"]];
+ return `
+${blkHead('Twelve content pillars','Post-launch. Every pillar, its platform, format and frequency \u2014 and the cadence the calendar actually runs.')}
+<div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
+ <thead><tr><th>Pillar</th><th>Platform</th><th>Format</th><th data-n>Frequency</th>
+  <th data-n>In the calendar</th><th>Owner</th><th>Funnel goal</th></tr></thead>
+ <tbody>${T.map(([p,pl,f,fr,ac,oldo,ow,g])=>`<tr>
+  <td class="semi">${esc(p)}</td><td class="t-label muted">${esc(pl)}</td>
+  <td class="t-label">${esc(f)}</td><td data-n class="fig t-label">${esc(fr)}</td>
+  <td data-n class="fig t-label semi">${esc(ac)}</td>
+  <td class="t-label">${esc(ow)}<br><span class="t-micro faint">was ${esc(oldo)}</span></td>
+  <td><span class="badge">${esc(g)}</span></td></tr>`).join('')}
+ </tbody></table></div></div>
+<div class="note" style="margin-bottom:1.25rem"><b>Frequency</b> is the figure carried in the investor plan. <b>In the calendar</b> is what the four-week rotation actually schedules, averaged over its 36 posts. The plan's column adds to roughly fourteen owned posts a week; this team is resourced for nine. Where the two differ, nine is the number.</div>
+${blkHead('Owners','The plan named four roles that do not exist here. Every pillar has a person.')}
+<div class="g4" style="margin-bottom:1.25rem">
+ ${[['Meghana','7 pillars','Social and content lead'],['Mudit','2 pillars','Digital marketing'],
+    ['Mudit and Meghana','1 pillar','Creator programme, shared'],['Rahul','1 pillar','Founder story only']]
+  .map(([a,b,c])=>`<div class="panel"><div class="p-body"><div class="lbl-p faint">${esc(a)}</div>
+   <div class="t-fig fig" style="margin-top:.375rem">${esc(b)}</div>
+   <div class="t-micro faint" style="margin-top:.25rem">${esc(c)}</div></div></div>`).join('')}
+</div>
+<div class="note"><b>Store content is the twelfth and it is not live.</b> It reads \u201cweekly from Year 2\u201d and is owned by Retail Ops in the plan. MENSCH has no stores and no retail team, so nothing is scheduled against it. It stays on the list so it is not forgotten when stores open.</div>`;
+};
+
+
+PAGES['social/prelaunch']=()=>{
+ const T=[["The world around it", "Instagram feed", "Still + short reel", "2× week", "16 Feb", "Meghana", "Awareness"], ["Fabric and construction", "Instagram, website", "Close-up video", "2× week", "16 Feb", "Meghana", "Trust"], ["Behind the scenes", "Instagram Stories", "Story series", "Daily", "16 Feb", "Meghana", "Trust"], ["Style education — how it fits", "Instagram reels, YouTube Shorts", "Reel", "1× week", "16 Feb", "Meghana", "Consideration"], ["Creator collaborations", "Instagram, creator handles", "Reel", "1× week", "16 Feb", "Mudit and Meghana", "Reach"], ["Founder story", "Instagram, LinkedIn", "Long-form video", "1× month", "23 Feb", "Rahul", "Trust"], ["First looks — detail only", "Instagram feed", "Carousel", "1× week", "16 Feb", "Meghana", "Desire"], ["Product — the range", "Instagram feed + reels", "Reel + carousel", "2× week", "1 Mar", "Meghana", "Desire"], ["Styling combinations", "Instagram feed", "Carousel", "1× week", "1 Mar", "Meghana", "Desire"], ["Waitlist and early access", "All channels", "Multi-format", "2× week", "1 Mar", "Mudit", "Sign-ups"], ["Manufacturing", "Instagram, YouTube", "Documentary short", "1× month", "23 Mar", "Meghana", "Differentiation"], ["The countdown — date, sizes, how it works", "Instagram feed + Stories", "Still + story", "Daily", "15 Mar", "Mudit", "Urgency"]];
+ return `
+${blkHead('Pre-launch content pillars','16 February to 31 March. Nothing is for sale yet, so nothing here sells.')}
+<div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
+ <thead><tr><th>Pillar</th><th>Platform</th><th>Format</th><th data-n>Frequency</th>
+  <th data-n>Live from</th><th>Owner</th><th>Funnel goal</th></tr></thead>
+ <tbody>${T.map(([p,pl,f,fr,lv,ow,g])=>`<tr>
+  <td class="semi">${esc(p)}</td><td class="t-label muted">${esc(pl)}</td>
+  <td class="t-label">${esc(f)}</td><td data-n class="fig t-label">${esc(fr)}</td>
+  <td data-n class="fig t-label semi">${esc(lv)}</td>
+  <td class="t-label">${esc(ow)}</td>
+  <td><span class="badge">${esc(g)}</span></td></tr>`).join('')}
+ </tbody></table></div></div>
+${blkHead('The ramp','Not every pillar starts on day one. Three phases, five a week rising to nine.')}
+<div class="g3" style="margin-bottom:1.25rem">
+ ${[['Arrive','16 \u2013 28 Feb','5 a week','Look, cloth and the people making it. No garment shown whole.'],
+    ['Reveal','1 \u2013 14 Mar','7 a week','Lookbook is cut. Product goes up; the waitlist is the only ask.'],
+    ['Countdown','15 \u2013 31 Mar','9 a week','Date, sizes, what drops, creators live. Full cadence.']]
+  .map(([a,b,c,d])=>`<div class="panel"><div class="p-body"><div class="lbl-p faint">${esc(a)}</div>
+   <div class="t-fig fig" style="margin-top:.375rem">${esc(c)}</div>
+   <div class="t-micro faint" style="margin-top:.25rem">${esc(b)}</div>
+   <p class="t-label muted" style="margin-top:.5rem">${esc(d)}</p></div></div>`).join('')}
+</div>
+<div class="note" style="margin-bottom:1.25rem"><b>47 posts between the first one and launch.</b> Stories run daily from 16 February. By 31 March the cadence is already the nine a week that carries on after the store opens \u2014 the pre-launch weeks are how the team gets to that pace, not a different way of working.</div>
+<div class="note"><b>Four pillars do not appear here.</b> Customer stories, Reviews and social proof, Drop announcements and Store content all need a live store, so they switch on from 1 April. Everything else carries straight across.</div>`;
+};
+
+
 PAGES['social/platforms']=()=>`
 ${blkHead('Where we are, and how often','Instagram is the brand. Everything else supports it.')}
 <div class="panel" style="margin-bottom:1.25rem"><div class="p-body flush"><table class="t">
@@ -2548,6 +2606,7 @@ BUILT['rhythm/week']=BUILT['rhythm/reporting']=BUILT['rhythm/decisions']=true;
 
 PAGES['digital/stack']=()=>PAGES['tools/stack']();
 BUILT['digital/stack']=true;
+BUILT['social/content']=BUILT['social/prelaunch']=true;
 
 const h0=location.hash.slice(1);
 if(h0)go(h0); else route();
